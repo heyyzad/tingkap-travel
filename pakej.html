@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pakej kumpulan | Tingkap Travel (konsep)</title>
+<meta name="description" content="Semua pakej kumpulan Tingkap Travel dengan penapis destinasi, bajet dan tempoh.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/pages.css">
+<link rel="stylesheet" href="css/v3.css">
+</head>
+<body data-page="pakej">
+<div class="util">
+  <div class="wrap">
+    <span class="l" data-en="Concept site · Licence KPL 0000 (sample)">Laman konsep · Lesen KPL 0000 (contoh)</span>
+    <span class="r"><a href="tel:0300000000">03-0000 0000</a><a href="mailto:hello@tingkaptravel.example">hello@tingkaptravel.example</a>
+      <span class="lang" role="group" aria-label="Bahasa"><button data-lang="bm" class="on">BM</button><button data-lang="en">EN</button></span></span>
+  </div>
+</div>
+
+<header class="hdr">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Tingkap Travel"><span class="lg">Tingkap<b>Travel</b></span></a>
+    <nav class="nav" id="nav">
+      <a href="pakej.html" class="on" aria-current="page" data-en="Packages">Pakej</a>
+      <a href="destinasi.html" data-en="Destinations">Destinasi</a>
+      <a href="tentang.html" data-en="About us">Tentang kami</a>
+      <a href="hubungi.html" data-en="Contact">Hubungi</a>
+    </nav>
+    <a class="btn btn-wa" data-wa="Salam Tingkap Travel, saya ingin bertanya tentang pakej percutian.">WhatsApp</a>
+    <button class="burger" aria-label="Menu" aria-controls="nav" aria-expanded="false"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero-pk">
+  <div class="wrap">
+    <div>
+      <p class="crumb"><a href="index.html" data-en="Home">Utama</a> / <span data-en="Packages">Pakej</span></p>
+      <h1 data-en="Group packages">Pakej kumpulan</h1>
+      <p class="lead" data-en="Price per adult, including flights, hotels, halal meals and tipping. Filter by destination, budget and length, or compare up to three packages.">Harga seorang dewasa, termasuk penerbangan, hotel, makanan halal dan tipping. Tapis ikut destinasi, bajet dan tempoh, atau banding sehingga tiga pakej.</p>
+      <p class="count big" id="count" aria-live="polite"></p>
+    </div>
+    <div class="fan" id="pk-fan"><img alt=""><img alt=""><img alt=""></div>
+  </div>
+</section>
+<section id="pakej" class="list-sec">
+  <div class="wrap">
+    <div class="fcard">
+      <div class="fbar">
+        <label class="ff grow"><span data-en="Search">Cari</span><input id="f-q" type="search" placeholder="cth. Fuji, Cappadocia, Sapa" autocomplete="off"></label>
+        <label class="ff"><span data-en="Destination">Destinasi</span><select id="f-dest"><option value="all" data-en="All">Semua</option></select></label>
+        <label class="ff"><span data-en="Length">Tempoh</span><select id="f-len"><option value="all" data-en="Any">Semua</option><option value="short" data-en="5-6 days">5-6 hari</option><option value="mid" data-en="7-8 days">7-8 hari</option><option value="long" data-en="9 days or more">9 hari ke atas</option></select></label>
+        <label class="ff"><span data-en="Sort by">Susun ikut</span><select id="f-sort"><option value="price" data-en="Lowest price">Harga terendah</option><option value="price-d" data-en="Highest price">Harga tertinggi</option><option value="save" data-en="Biggest saving">Jimat paling banyak</option><option value="days" data-en="Shortest trip">Tempoh terpendek</option></select></label>
+      </div>
+      <div class="filters">
+        <div class="tabs" id="tabs"><button class="on" data-v="all" data-en="All">Semua</button><button data-v="asia" data-en="East Asia & Vietnam">Asia Timur & Vietnam</button><button data-v="mideast" data-en="Middle East & Egypt">Timur Tengah & Mesir</button><button data-v="europe" data-en="Europe & Morocco">Eropah & Maghribi</button></div>
+        <label class="budget"><span data-en="Budget up to">Bajet sehingga</span><input type="range" id="budget" min="3500" max="11500" step="100" value="11500"><b id="budget-v"></b></label>
+        <button class="reset" id="f-reset" data-en="Reset">Set semula</button>
+      </div>
+    </div>
+    <div class="grid" id="grid" data-compare="1"></div>
+  </div>
+</section>
+
+<div class="cmp-bar" id="cmp-bar" hidden><div class="wrap"><span id="cmp-n"></span><span class="cmp-names" id="cmp-names"></span><button class="btn btn-white" id="cmp-open" data-en="Compare now">Banding sekarang</button><button class="cmp-clear" id="cmp-clear" data-en="Clear">Kosongkan</button></div></div>
+<div class="modal" id="cmp-modal" role="dialog" aria-modal="true" aria-labelledby="cmp-h"><div class="modal-box"><div class="modal-top"><h3 id="cmp-h" data-en="Compare packages">Banding pakej</h3><button id="cmp-x" data-en="Close ✕">Tutup ✕</button></div><div class="modal-body" id="cmp-body"></div></div></div>
+<section class="cta">
+  <div class="wrap">
+    <div><h2 class="h2" data-en="Can't find a date that suits you?">Tak jumpa tarikh yang sesuai?</h2><p data-en="Tell us where and when. A consultant replies during office hours.">Beritahu kami ke mana dan bila. Perunding kami membalas pada waktu pejabat.</p></div>
+    <div class="cta-btns"><a class="btn btn-wa" data-wa="Salam Tingkap Travel, saya ingin bertanya tentang pakej percutian.">WhatsApp</a><a class="btn btn-white" href="hubungi.html" data-en="Contact page">Halaman hubungi</a></div>
+  </div>
+</section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-grid">
+      <div><span class="lg">Tingkap<b>Travel</b></span><p>Tingkap Travel &amp; Tours<br>000000-X (contoh) · Lesen KPL 0000 (contoh)</p><p style="margin-top:10px">Kuala Lumpur (alamat contoh)</p></div>
+      <div><h5 data-en="Explore">Teroka</h5><ul><li><a href="pakej.html" data-en="Packages">Pakej</a></li><li><a href="destinasi.html" data-en="Destinations">Destinasi</a></li></ul></div>
+      <div><h5 data-en="Company">Syarikat</h5><ul><li><a href="tentang.html" data-en="About us">Tentang kami</a></li></ul></div>
+      <div><h5 data-en="Contact">Hubungi</h5><ul><li><a href="tel:0300000000">03-0000 0000</a></li><li><a href="mailto:hello@tingkaptravel.example">hello@tingkaptravel.example</a></li></ul></div>
+    </div>
+    <div class="ftr-bot"><span>© 2026 Tingkap Travel &amp; Tours</span><span>Laman konsep untuk perniagaan rekaan. Semua nama, harga dan nombor ialah contoh.<br>A concept site for a made-up business. Every name, price and number is a sample.</span></div>
+  </div>
+</footer>
+
+<a class="fab" data-wa="Salam Tingkap Travel, saya ingin bertanya tentang pakej percutian." aria-label="WhatsApp"><span>WhatsApp</span></a>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="d-title">
+  <div class="d-top"><span id="d-code"></span><button id="d-close" data-en="Close ✕">Tutup ✕</button></div>
+  <div class="d-body" id="d-body"></div>
+  <div class="d-foot">
+    <div class="stepper"><button type="button" id="d-minus" aria-label="Kurang">−</button><output id="d-pax">2</output><button type="button" id="d-plus" aria-label="Tambah">+</button></div>
+    <div class="tot"><span data-en="Estimate, adults">Anggaran, dewasa</span><b id="d-total"></b></div>
+    <a class="btn btn-wa" id="d-wa" target="_blank" rel="noopener" data-en="Book by WhatsApp">Tempah melalui WhatsApp</a>
+  </div>
+</aside>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Gambar"><button id="lb-x" aria-label="Tutup">✕</button><button id="lb-pv" class="lb-a" aria-label="Sebelum">‹</button><img id="lb-img" alt=""><button id="lb-nx" class="lb-a" aria-label="Seterusnya">›</button></div>
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
